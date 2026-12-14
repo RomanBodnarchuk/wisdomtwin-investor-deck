@@ -1,19 +1,13 @@
-# WisdomTwin investor deck (GitHub Pages mirror)
+# WisdomTwin investor deck
 
-Deck version: **E10 FINAL — 2026-10-14** (WisdomTwin, Inc., Delaware C-Corp · USD $1M post-money SAFE)
-MD5: `a2dfc1fdab63a33ecc2081f15db239cb` · 20 pages · 6.7 MB
+**Edition 16**, December 11, 2026. Claude Design System edition, 14 slides.
 
-All deck URLs on this host serve the E10 bytes, including historical E4/E9-named aliases:
-- https://romanbodnarchuk.github.io/wisdomtwin-investor-deck/WisdomTwin-Investor-Deck.pdf
-- https://romanbodnarchuk.github.io/wisdomtwin-investor-deck/WisdomTwin-Investor-Deck-E10-FINAL-2026-10-14.pdf
-- /deck.pdf · /wisdomtwin-deck.pdf · /WisdomTwin-E4-Investor-Deck-2026-08-10.pdf · /WisdomTwin-E4-Investor-Deck-2026-08-11.pdf
+| Format | File | SHA-256 |
+| --- | --- | --- |
+| PDF | [WisdomTwin-Investor-Deck.pdf](WisdomTwin-Investor-Deck.pdf) | `bad6e3d92c66a687da389cd946ee66a02de0a84690efd1935b9f472f6c4f4552` |
+| Interactive HTML | [index.html](index.html) | `b9f0f2b4a448c2e31f1847250089055351ed9f428d7d00a5b24f845cbb06e18e` |
+| Editable PPTX | [WisdomTwin-Investor-Deck.pptx](WisdomTwin-Investor-Deck.pptx) | `23c93906cf7849ef73b5ae8bca25b6ec8d0be019613f0048d5b9df137f45acee` |
 
-E10 HTML viewer: https://romanbodnarchuk.github.io/wisdomtwin-investor-deck/deck-e10.html
-Investor page: https://romanbodnarchuk.github.io/wisdomtwin-investor-deck/invest/
-One-pager: https://romanbodnarchuk.github.io/wisdomtwin-investor-deck/one-pager/
+The historical E4 and E10 PDF URLs and the short PDF aliases serve the Edition 16 PDF. The GitHub Pages mirror includes the [investor overview](invest/) and [one-pager](one-pager/).
 
-**Canonical production deck URL** (used in all investor materials) remains the Netlify host:
-https://wisdomtwin-deck.netlify.app/WisdomTwin-Investor-Deck.pdf
-Netlify deploys by manual drag-drop of the local `deck-host/` folder (see wisdomtwin-raise/outreach/deck-host/README.md), staged with the same E10 bytes.
-
-One deck version in public at any time (raise stop-list rule). Older versions live only in local `archive/` folders.
+[Canonical production PDF on Netlify](https://wisdomtwin-deck.netlify.app/WisdomTwin-Investor-Deck.pdf)

@@ -7,7 +7,19 @@
   for = "/*.pdf"
   [headers.values]
     Content-Type = "application/pdf"
+    X-WisdomTwin-Deck-Version = "E16-2026-12-11"
     Cache-Control = "public, max-age=300"
+
+[[headers]]
+  for = "/*.pptx"
+  [headers.values]
+    Content-Type = "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    X-WisdomTwin-Deck-Version = "E16-2026-12-11"
+
+[[headers]]
+  for = "/"
+  [headers.values]
+    X-WisdomTwin-Deck-Version = "E16-2026-12-11"
 
 [[redirects]]
   from = "/WisdomTwin-E4-Investor-Deck-2026-08-10.pdf"
@@ -27,6 +39,27 @@
 [[redirects]]
   from = "/wisdomtwin-deck.pdf"
   to = "/WisdomTwin-Investor-Deck.pdf"
+  status = 200
+
+[[redirects]]
+  from = "/wisdomtwin-deck.pptx"
+  to = "/WisdomTwin-Investor-Deck.pptx"
+  status = 200
+
+[[redirects]]
+  from = "/deck.pptx"
+  to = "/WisdomTwin-Investor-Deck.pptx"
+  status = 200
+
+[[redirects]]
+  from = "/WisdomTwin-Investor-Deck-E10-FINAL-2026-10-14.pdf"
+  to = "/WisdomTwin-Investor-Deck.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/wisdomtwin-deck.html"
+  to = "/index.html"
   status = 200
 
 [[redirects]]
