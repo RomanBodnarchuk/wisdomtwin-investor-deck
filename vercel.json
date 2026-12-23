@@ -6,20 +6,20 @@
       "source": "/(.*).pdf",
       "headers": [
         { "key": "Content-Type", "value": "application/pdf" },
-        { "key": "X-WisdomTwin-Deck-Version", "value": "E16-2026-12-11" }
+        { "key": "X-WisdomTwin-Deck-Version", "value": "E16-rev-2026-12-17" }
       ]
     },
     {
       "source": "/(.*).pptx",
       "headers": [
         { "key": "Content-Type", "value": "application/vnd.openxmlformats-officedocument.presentationml.presentation" },
-        { "key": "X-WisdomTwin-Deck-Version", "value": "E16-2026-12-11" }
+        { "key": "X-WisdomTwin-Deck-Version", "value": "E16-rev-2026-12-17" }
       ]
     },
     {
       "source": "/",
       "headers": [
-        { "key": "X-WisdomTwin-Deck-Version", "value": "E16-2026-12-11" }
+        { "key": "X-WisdomTwin-Deck-Version", "value": "E16-rev-2026-12-17" }
       ]
     }
   ],

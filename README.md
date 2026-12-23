@@ -1,13 +1,13 @@
 # WisdomTwin investor deck
 
-**Edition 16**, December 11, 2026. Claude Design System edition, 14 slides.
+**Edition 16, revised December 17, 2026.** 14 slides. Designated the release on December 23, 2026.
 
 | Format | File | SHA-256 |
 | --- | --- | --- |
-| PDF | [WisdomTwin-Investor-Deck.pdf](WisdomTwin-Investor-Deck.pdf) | `bad6e3d92c66a687da389cd946ee66a02de0a84690efd1935b9f472f6c4f4552` |
-| Interactive HTML | [index.html](index.html) | `b9f0f2b4a448c2e31f1847250089055351ed9f428d7d00a5b24f845cbb06e18e` |
-| Editable PPTX | [WisdomTwin-Investor-Deck.pptx](WisdomTwin-Investor-Deck.pptx) | `23c93906cf7849ef73b5ae8bca25b6ec8d0be019613f0048d5b9df137f45acee` |
+| PDF | [WisdomTwin-Investor-Deck.pdf](WisdomTwin-Investor-Deck.pdf) | `f60c832defa714747e02560c4ae995142cbed9f8cc93eecf003e7cb2f11a6281` |
+| Interactive HTML | [index.html](index.html) | `2d756ad04f6f1807395d254e3fc0c3141f9854c98cf1c5560876880a8d4d5541` |
+| Editable PPTX | [WisdomTwin-Investor-Deck.pptx](WisdomTwin-Investor-Deck.pptx) | `d1e3c21a1126344de72e95d31a90263697d5b4d086a00400c2ee92c93c0fcb1b` |
 
-The historical E4 and E10 PDF URLs and the short PDF aliases serve the Edition 16 PDF. The GitHub Pages mirror includes the [investor overview](invest/) and [one-pager](one-pager/).
+The historical E4, E10 and E16 (2026-12-11) file URLs and the short PDF aliases serve this release. The GitHub Pages mirror includes the [investor overview](invest/).
 
 [Canonical production PDF on Netlify](https://wisdomtwin-deck.netlify.app/WisdomTwin-Investor-Deck.pdf)

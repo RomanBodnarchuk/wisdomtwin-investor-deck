@@ -7,19 +7,19 @@
   for = "/*.pdf"
   [headers.values]
     Content-Type = "application/pdf"
-    X-WisdomTwin-Deck-Version = "E16-2026-12-11"
+    X-WisdomTwin-Deck-Version = "E16-rev-2026-12-17"
     Cache-Control = "public, max-age=300"
 
 [[headers]]
   for = "/*.pptx"
   [headers.values]
     Content-Type = "application/vnd.openxmlformats-officedocument.presentationml.presentation"
-    X-WisdomTwin-Deck-Version = "E16-2026-12-11"
+    X-WisdomTwin-Deck-Version = "E16-rev-2026-12-17"
 
 [[headers]]
   for = "/"
   [headers.values]
-    X-WisdomTwin-Deck-Version = "E16-2026-12-11"
+    X-WisdomTwin-Deck-Version = "E16-rev-2026-12-17"
 
 [[redirects]]
   from = "/WisdomTwin-E4-Investor-Deck-2026-08-10.pdf"
